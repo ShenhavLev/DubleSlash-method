@@ -1,0 +1,14 @@
+{
+  "name": "ds-analytics-reporting",
+  "domain": "analytics",
+  "phase": "deliver",
+  "description": "Produces structured analytics reports using the insight pyramid (observation→insight→recommendation), cohort analysis, anomaly detection with hypotheses, and segment comparison.",
+  "tags": ["analytics", "deliver"],
+  "fish": ["Nemo", "Tuna", "Salmon", "Willy"],
+  "model": "inherit",
+  "version": "2.0.0",
+  "author": "Duble//Slash",
+  "updated": "2026-05-25",
+  "prev_skill": "ds-analytics-dashboard-design",
+  "next_skill": "ds-analytics-data-retrospective"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ds-analytics-measurement-framework",
+  "domain": "analytics",
+  "phase": "define",
+  "description": "Defines the 4-level metric hierarchy (Input/Output/Outcome/Impact), north star metric, decision matrix, counter-metrics, and instrumentation requirements connecting user actions to business outcomes.",
+  "tags": ["analytics", "define"],
+  "fish": ["Nemo", "Tuna", "Salmon", "Willy"],
+  "model": "inherit",
+  "version": "2.0.0",
+  "author": "Duble//Slash",
+  "updated": "2026-05-25",
+  "prev_skill": "ds-analytics-kpi-definition",
+  "next_skill": "ds-analytics-analytics-implementation"
+}
